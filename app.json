@@ -1,20 +1,36 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "Sahihi Homes",
+    "slug": "sahihi-homes",
+    "scheme": "sahihi",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/sahihi-icon.png",
     "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Sahihi Homes uses your location to record plot boundary beacons during site verification."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Sahihi Homes uses the camera to capture site photos during verification."
+        }
+      ]
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "tz.co.sahihihomes.app"
     },
     "android": {
+      "package": "tz.co.sahihihomes.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/sahihi-icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
